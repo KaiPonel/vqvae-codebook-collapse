@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Final Validation Metrics (fashion_mnist)}
+\begin{tabular}{lccc}
+\toprule
+Method & Usage (\%) & Recon MSE & Perplexity \\
+\midrule
+Gradient (Baseline) & $48.0 \pm 11.8$ & $0.0312 \pm 0.0010$ & $163.2 \pm 38.6$ \\
+Gradient + Restart & $100.0 \pm 0.0$ & $0.0270 \pm 0.0004$ & $302.5 \pm 12.2$ \\
+EMA & $100.0 \pm 0.0$ & $0.0264 \pm 0.0002$ & $203.4 \pm 16.8$ \\
+EMA + Restart & $100.0 \pm 0.0$ & $0.0272 \pm 0.0003$ & $306.1 \pm 10.6$ \\
+\bottomrule
+\end{tabular}
+\end{table}

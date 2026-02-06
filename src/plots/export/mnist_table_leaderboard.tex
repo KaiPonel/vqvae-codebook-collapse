@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Final Validation Metrics (mnist)}
+\begin{tabular}{lccc}
+\toprule
+Method & Usage (\%) & Recon MSE & Perplexity \\
+\midrule
+Gradient (Baseline) & $25.8 \pm 5.1$ & $0.0186 \pm 0.0013$ & $90.8 \pm 17.7$ \\
+Gradient + Restart & $100.0 \pm 0.0$ & $0.0139 \pm 0.0010$ & $340.6 \pm 11.8$ \\
+EMA & $62.5 \pm 18.7$ & $0.0145 \pm 0.0008$ & $132.7 \pm 39.3$ \\
+EMA + Restart & $100.0 \pm 0.0$ & $0.0145 \pm 0.0008$ & $346.6 \pm 12.6$ \\
+\bottomrule
+\end{tabular}
+\end{table}
